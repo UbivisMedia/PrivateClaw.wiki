@@ -1,12 +1,16 @@
+<!-- Auto-synced from README.md in the main repository. Do not edit this page in the wiki repo. -->
+
+# PrivateClaw Wiki
+
 Diese Wiki-Dokumentation beschreibt den aktuellen Nutzungsstand der Anwendung `PrivateClaw`.
 Sie ist auf den derzeit implementierten Funktionsumfang abgestimmt und richtet sich an Anwender, die mit Projekten, Workflows, Tools und Zeitplaenen arbeiten wollen.
 
 ## Inhaltsverzeichnis
 
-- [Schnellstart](./Schnellstart.md)
-- [Workflows](./Workflows.md)
-- [Tools](./Tools.md)
-- [Zeitplaene](./Zeitplaene.md)
+- [Schnellstart](Schnellstart)
+- [Workflows](Workflows)
+- [Tools](Tools)
+- [Zeitplaene](Zeitplaene)
 
 ## Was PrivateClaw aktuell kann
 
@@ -51,14 +55,13 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 
 Beispiel-Workflows liegen unter:
 
-- [docs/examples/README.md](../examples/README.md)
-- [docs/examples/comfy_prompt_pipeline_workflow.json](../examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/README.md](Examples)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/ef7a14a7007c610ce37de6af56503ca70bf7c5e9/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 ## Empfohlene Lesereihenfolge
 
-1. [Schnellstart](./Schnellstart.md)
-2. [Workflows](./Workflows.md)
-3. [Tools](./Tools.md)
-4. [Zeitplaene](./Zeitplaene.md)
+1. [Schnellstart](Schnellstart)
+2. [Workflows](Workflows)
+3. [Tools](Tools)
+4. [Zeitplaene](Zeitplaene)
 
-Ask Local LLM
