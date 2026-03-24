@@ -1,5 +1,3 @@
-# Schnellstart
-
 Diese Seite zeigt den schnellsten Weg zu einem funktionierenden Projekt in `PrivateClaw`.
 
 ## 1. Voraussetzungen
