@@ -20,8 +20,9 @@ Der aktuelle Schwerpunkt liegt auf:
 
 - Projektverwaltung mit Provider- und Modellwahl
 - Workflow-Ausfuehrung ueber `Ollama` oder `LM Studio`
-- Persistenter Projekterinnerung
+- Persistenter Projekterinnerung mit anpinnbaren Schluessel-Eintraegen
 - Visuellem Workflow-Editor mit JSON-Synchronisation
+- Template-Bibliothek fuer schnell importierbare Workflow-Vorlagen
 - Tool-Schritten fuer Dateien, Verzeichnisse, Memory-Ingest und `ComfyUI`
 - Zeitgesteuerter Ausfuehrung von Workflows innerhalb der laufenden App
 
@@ -35,18 +36,19 @@ Der aktuelle Schwerpunkt liegt auf:
 
 ## Navigation in der App
 
-In der linken Navigation der App gibt es aktuell vier Hauptbereiche:
+In der linken Navigation der App gibt es aktuell fuenf Hauptbereiche:
 
 - `Projekte`
 - `Workflows`
 - `Erinnerung`
+- `Runs`
 - `Zeitplaene`
 
 Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 
 ## Wichtige Hinweise
 
-- Automatische Zeitplaene laufen aktuell nur, solange die App geoeffnet ist.
+- Automatische Zeitplaene laufen, solange die App selbst aktiv ist, bei verfuegbarem Tray auch im Hintergrund.
 - Prompt-Antworten werden automatisch von typischen Reasoning-Tags wie `<think>...</think>` bereinigt.
 - Sichtbare Workflow-Ausgaben verwenden die bereinigte Antwort.
 - Extrahiertes Reasoning kann bei Bedarf separat ueber Variablen wie `{{last_reasoning}}` gespeichert werden.
@@ -57,7 +59,7 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 Beispiel-Workflows liegen unter:
 
 - [docs/examples/README.md](Examples)
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/162918c532f939682e3cb46dbd59b236b75ff1a4/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/bb58d64a71e50b79590f66f2e49afb555dd9a74c/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 ## Empfohlene Lesereihenfolge
 
