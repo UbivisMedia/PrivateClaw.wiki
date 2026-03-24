@@ -1,5 +1,3 @@
-# PrivateClaw Wiki
-
 Diese Wiki-Dokumentation beschreibt den aktuellen Nutzungsstand der Anwendung `PrivateClaw`.
 Sie ist auf den derzeit implementierten Funktionsumfang abgestimmt und richtet sich an Anwender, die mit Projekten, Workflows, Tools und Zeitplaenen arbeiten wollen.
 
