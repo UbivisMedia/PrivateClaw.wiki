@@ -10,6 +10,7 @@ Sie ist auf den derzeit implementierten Funktionsumfang abgestimmt und richtet s
 - [Schnellstart](Schnellstart)
 - [Workflows](Workflows)
 - [Tools](Tools)
+- [Runs](Runs)
 - [Zeitplaene](Zeitplaene)
 
 ## Was PrivateClaw aktuell kann
@@ -56,12 +57,13 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 Beispiel-Workflows liegen unter:
 
 - [docs/examples/README.md](Examples)
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/ef7a14a7007c610ce37de6af56503ca70bf7c5e9/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/162918c532f939682e3cb46dbd59b236b75ff1a4/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 ## Empfohlene Lesereihenfolge
 
 1. [Schnellstart](Schnellstart)
 2. [Workflows](Workflows)
 3. [Tools](Tools)
-4. [Zeitplaene](Zeitplaene)
+4. [Runs](Runs)
+5. [Zeitplaene](Zeitplaene)
 
