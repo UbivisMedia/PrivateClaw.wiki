@@ -385,7 +385,7 @@ Die Details dazu stehen in [Tools](Tools).
 
 Ein fertiges Beispiel liegt unter:
 
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/d59e72f040d6478473f86e6d5a829cb26dcdc5e7/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/6e6a8c287e5104bbd80eb6a3719f092eb9314578/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 Dieses Muster:
 
