@@ -32,5 +32,5 @@ Falls du das extrahierte Reasoning bewusst separat speichern willst, stehen zusa
 
 ## Dateien
 
-- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/bb58d64a71e50b79590f66f2e49afb555dd9a74c/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/d59e72f040d6478473f86e6d5a829cb26dcdc5e7/docs/examples/comfy_prompt_pipeline_workflow.json)
 

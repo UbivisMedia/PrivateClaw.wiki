@@ -89,6 +89,27 @@ Aktuell gibt es Buttons fuer:
 
 Die rechte Detailansicht ist scrollbar, damit auch umfangreiche Konfigurationen wie `ComfyUI` bequem bearbeitet werden koennen.
 
+## Workflow-Debugger
+
+Neben der normalen Ausfuehrung gibt es eine `Debug-Ausfuehrung`.
+Sie fuehrt den Workflow real aus, speichert aber zusaetzlich pro Schritt einen Trace.
+
+Der Debugger zeigt:
+
+- die Reihenfolge der ausgefuehrten Schritte
+- Status pro Schritt
+- Input- und Output-Vorschau
+- die Zielvariable des Schritts
+- den naechsten angesprungenen Schritt
+- Variablen-Snapshots nach jedem Schritt
+- schrittspezifische Logs
+
+Wichtig:
+
+- Secrets wie `{{secret.name}}` werden im Variablen-Snapshot maskiert angezeigt
+- die Debug-Ausfuehrung ist ein echter Lauf, kein reiner Trockenmodus
+- `save_memory` und Tool-Schritte verhalten sich dabei wie in normalen Runs
+
 ## Verfuegbare Platzhaltervariablen
 
 Workflows nutzen Platzhalter im Format `{{variable_name}}`.
@@ -364,7 +385,7 @@ Die Details dazu stehen in [Tools](Tools).
 
 Ein fertiges Beispiel liegt unter:
 
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/bb58d64a71e50b79590f66f2e49afb555dd9a74c/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/d59e72f040d6478473f86e6d5a829cb26dcdc5e7/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 Dieses Muster:
 
