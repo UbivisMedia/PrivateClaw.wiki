@@ -59,7 +59,7 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 Beispiel-Workflows liegen unter:
 
 - [docs/examples/README.md](Examples)
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/6e6a8c287e5104bbd80eb6a3719f092eb9314578/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/e6430605f9099267434728dda911171c60bfe669/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 ## Empfohlene Lesereihenfolge
 

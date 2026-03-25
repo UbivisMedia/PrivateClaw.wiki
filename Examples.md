@@ -30,8 +30,28 @@ Prompt-Ausgaben werden beim Workflow-Lauf automatisch von typischen Reasoning-Ta
 Fuer sichtbare Folge-Schritte wie `{{last_response}}` oder `{{positive_prompt}}` wird nur die bereinigte Ausgabe verwendet.
 Falls du das extrahierte Reasoning bewusst separat speichern willst, stehen zusaetzlich Variablen wie `{{last_reasoning}}` oder `{{positive_prompt_reasoning}}` zur Verfuegung.
 
+## Buchautor Szene Workflow
+
+Datei:
+
+`buchautor_szene_workflow.json`
+
+Zweck:
+
+- restauriert Kapitel- und Szenenstand aus einem Fortschritts-Memory
+- nutzt `variables.set` fuer Titel, Dateipfade, Labels und Zaehler
+- bootstrappt Hauptcharakter-Memories nur dann, wenn noch keine vorhanden sind
+- schreibt eine neue Szene und exportiert sie als Markdown-Datei
+- legt bei Bedarf gezielte Update-Memories fuer Nebencharaktere, Orte und plotrelevante Ereignisse an
+- speichert am Ende den naechsten Kapitel-/Szenenstand wieder als Fortschritts-Memory
+
+Hinweis:
+
+Der Workflow legt Erinnerungen fuer neue Figuren, Orte und Ereignisse als kategorisierte Update-Notizen an.
+Solange es noch keine Schleifen oder Foreach-Schritte gibt, ist das der robusteste Weg, mehrere neue Entitaeten in einem Run gesammelt festzuhalten.
+
 ## Dateien
 
-- [buchautor_szene_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/6e6a8c287e5104bbd80eb6a3719f092eb9314578/docs/examples/buchautor_szene_workflow.json)
-- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/6e6a8c287e5104bbd80eb6a3719f092eb9314578/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [buchautor_szene_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/e6430605f9099267434728dda911171c60bfe669/docs/examples/buchautor_szene_workflow.json)
+- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/e6430605f9099267434728dda911171c60bfe669/docs/examples/comfy_prompt_pipeline_workflow.json)
 
