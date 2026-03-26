@@ -465,7 +465,7 @@ Kompaktes Beispiel:
 
 Ein fertiges Beispiel liegt unter:
 
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/ba157529a211b5a61d649b4747807c9d13f20e4d/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/30a6a53f7a1b330dad842610554e040ad078e5b9/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 Dieses Muster:
 
