@@ -49,7 +49,8 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 ## Wichtige Hinweise
 
 - Automatische Zeitplaene laufen, solange die App selbst aktiv ist, bei verfuegbarem Tray auch im Hintergrund.
-- Prompt-Antworten werden automatisch von typischen Reasoning-Tags wie `<think>...</think>` bereinigt.
+- Prompt-Antworten werden automatisch von typischen Reasoning-Tags wie `<think>...</think>` und offensichtlichen Thinking-/Meta-Bloecken bereinigt.
+- Persistente Folgeschritte koennen zusaetzlich Guardrails wie `sanitize_before_persist`, `sanitize_before_write`, `skip_if_all_inputs_empty` und `fail_if_all_inputs_empty` nutzen.
 - Sichtbare Workflow-Ausgaben verwenden die bereinigte Antwort.
 - Extrahiertes Reasoning kann bei Bedarf separat ueber Variablen wie `{{last_reasoning}}` gespeichert werden.
 - Tool-Zugriffe auf Dateien und Verzeichnisse sind auf den konfigurierten Workspace ausgerichtet.
@@ -59,7 +60,7 @@ Das untere `Run-Protokoll` zeigt Laufmeldungen, Fehler und Hintergrundstarts.
 Beispiel-Workflows liegen unter:
 
 - [docs/examples/README.md](Examples)
-- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/30a6a53f7a1b330dad842610554e040ad078e5b9/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [docs/examples/comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/4182152c2192a6a1529a01bbc51851b061a14bce/docs/examples/comfy_prompt_pipeline_workflow.json)
 
 ## Empfohlene Lesereihenfolge
 

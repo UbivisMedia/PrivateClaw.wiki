@@ -26,9 +26,15 @@ Hinweis:
 Der Beispiel-Workflow nutzt den neuen Formular-/Builder-Modus von `comfyui.workflow`.
 Falls du spaeter etwas Komplexeres brauchst, kannst du denselben Schritt im Editor jederzeit auf `Rohes Workflow-JSON` umstellen.
 
-Prompt-Ausgaben werden beim Workflow-Lauf automatisch von typischen Reasoning-Tags wie `<think>...</think>` bereinigt.
+Prompt-Ausgaben werden beim Workflow-Lauf automatisch von typischen Reasoning-Tags wie `<think>...</think>` und offensichtlichen Thinking-/Meta-Bloecken bereinigt.
 Fuer sichtbare Folge-Schritte wie `{{last_response}}` oder `{{positive_prompt}}` wird nur die bereinigte Ausgabe verwendet.
 Falls du das extrahierte Reasoning bewusst separat speichern willst, stehen zusaetzlich Variablen wie `{{last_reasoning}}` oder `{{positive_prompt_reasoning}}` zur Verfuegung.
+
+Fuer persistente Folgeschritte gibt es zusaetzlich einfache Guardrails:
+
+- `sanitize_before_persist` fuer `save_memory`
+- `sanitize_before_write` fuer `file.write_text`
+- `skip_if_all_inputs_empty` oder `fail_if_all_inputs_empty`, um leere Entity-Extrakte oder leere Exporte vor dem Speichern abzufangen
 
 ## Buchautor Szene Workflow
 
@@ -60,6 +66,6 @@ damit Story-Kontext wirklich nur zum aktuellen Roman-Slug geladen wird.
 
 ## Dateien
 
-- [buchautor_szene_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/30a6a53f7a1b330dad842610554e040ad078e5b9/docs/examples/buchautor_szene_workflow.json)
-- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/30a6a53f7a1b330dad842610554e040ad078e5b9/docs/examples/comfy_prompt_pipeline_workflow.json)
+- [buchautor_szene_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/4182152c2192a6a1529a01bbc51851b061a14bce/docs/examples/buchautor_szene_workflow.json)
+- [comfy_prompt_pipeline_workflow.json](https://github.com/UbivisMedia/PrivateClaw/blob/4182152c2192a6a1529a01bbc51851b061a14bce/docs/examples/comfy_prompt_pipeline_workflow.json)
 
